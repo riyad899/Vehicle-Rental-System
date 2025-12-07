@@ -1,6 +1,4 @@
-#Live link of the project 
-[
-](https://assigment2-eosin.vercel.app/)
+
 # Vehicle Rental System API
 
 A complete RESTful API for a vehicle rental system with authentication, authorization, and role-based access control.
