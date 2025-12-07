@@ -3,6 +3,9 @@
 
 A complete RESTful API for a vehicle rental system with authentication, authorization, and role-based access control.
 
+## Live Link
+[https://assigment2-eosin.vercel.app/](https://assigment2-eosin.vercel.app/)
+
 ## Features
 
 - ✅ User authentication with JWT
